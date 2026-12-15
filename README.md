@@ -1,5 +1,5 @@
 <h1 align="center">Hilario Godoy</h1>
-<h3 align="center">Senior Analytics Engineer · Modern Data Stack · AI-Augmented Data Platforms</h3>
+<h3 align="center">Senior Analytics Engineer · Modern Data Stack · Agentic AI tools</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/hilariogodoy"><img src="https://img.shields.io/badge/LinkedIn-hilariogodoy-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -53,7 +53,6 @@ Built **Power BI** / Excel reporting, Power Query data preparation, and Power Ap
 | --- | --- | --- |
 | [**sound-factory**](https://github.com/hilariogodoy/sound-factory) | Autonomous AI music-production engine that treats DSP audio synthesis like a data warehouse pipeline — Medallion architecture (Bronze/Silver/Gold) with LangGraph orchestration. | Python · LangGraph · Agents |
 | [**analytics-engineering-ai-workspace**](https://github.com/hilariogodoy/analytics-engineering-ai-workspace) | AI control plane for analytics engineering — persistent task state, multi-session memory, and structured agent protocols for dbt, Snowflake, Jira, Slack, and Gmail. | Shell · Agents · MCP |
-| [**l2d-shipments**](https://github.com/hilariogodoy/l2d-shipments) | Model to detect shipments in transit that are likely to be delayed. | Python · dbt · Snowflake |
 | [**temp_humidity_data_pipeline**](https://github.com/hilariogodoy/temp_humidity_data_pipeline) | End-to-end pipeline for temperature/humidity sensor data — ingestion to analytics-ready models. | Python |
 | [**demand-forecasting**](https://github.com/hilariogodoy/demand-forecasting) | Weekly demand forecasting with regression modeling. | Python · Jupyter |
 
