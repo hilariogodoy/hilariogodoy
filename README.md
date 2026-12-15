@@ -12,10 +12,10 @@
 
 ## About me
 
-I'm a **Senior Analytics Engineer** with 5+ years turning messy operational data into trusted, tested, self-serve analytics. I build on the modern data stack — **dbt, Snowflake, SQL, and Python** — and I'm increasingly focused on **AI-augmented data engineering**: production LLM and agentic workflows that accelerate dbt development and automate data governance.
+I'm a **Senior Analytics Engineer** with 5+ years turning messy operational data into trusted, tested, self-serve analytics. I build on the modern data stack,  **dbt, Snowflake, SQL, and Python**, and I'm increasingly focused on **AI-augmented data engineering**: production LLM and agentic workflows that accelerate dbt development and automate data governance.
 
 - 🔭 Currently building operations analytics infrastructure at **Passport Shipping** (logistics data, SLA monitoring, cost analytics).
-- 🧠 Deep in **agentic AI for data teams** — LLM workflows, orchestration, and evaluation for analytics engineering.
+- 🧠 Deep in **agentic AI for data teams**: LLM workflows, orchestration, and evaluation for analytics engineering.
 - 📈 I care about outcomes: a **120%** lift in customer satisfaction and a **40%** cut in manual reporting effort from pipelines I've built.
 - 🌍 Based in Barcelona, open to remote / EU roles.
 - 💬 Ask me about dbt, dimensional modeling, Snowflake, or shipping AI agents that actually work in production.
