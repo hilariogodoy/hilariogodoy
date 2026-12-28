@@ -12,10 +12,10 @@
 
 ## About me
 
-I'm a **Senior Analytics Engineer** with 5+ years building trusted operational data models for **physical businesses — shipments, warehouses, and unit costs**. I work on the modern data stack — **dbt, Snowflake, SQL, and Python** — and I'm increasingly focused on **agentic AI**: production LLM workflows that automate the analytics process end-to-end.
+I'm a **Senior Analytics Engineer** with 5+ years building trusted operational data models for **physical businesses: shipments, warehouses, and unit costs**. I work on the modern data stack (**dbt, Snowflake, SQL, and Python**), and I'm increasingly focused on **agentic AI**: production LLM workflows that automate the analytics process end-to-end.
 
-- 🔭 Currently building operations analytics infrastructure at **Passport Shipping** — SLA / at-risk detection, unit-cost analytics, and logistics dimensional models.
-- 🧠 Deep in **agentic AI for data teams** — LLM workflows, MCP tooling, orchestration, and evaluation.
+- 🔭 Currently building operations analytics infrastructure at **Passport Shipping**: SLA / at-risk detection, unit-cost analytics, and logistics dimensional models.
+- 🧠 Deep in **agentic AI for data teams**: LLM workflows, MCP tooling, orchestration, and evaluation.
 - 🛰️ Extending into **IT/OT**: hands-on with **ESP32** sensors and edge telemetry data pipelines.
 - 📈 I care about outcomes: a **40%** cut in manual reporting effort from pipelines I've built.
 - 🌍 Based in Barcelona, open to remote / EU roles.
@@ -23,13 +23,13 @@ I'm a **Senior Analytics Engineer** with 5+ years building trusted operational d
 
 ## Experience
 
-**Senior Analytics Engineer** · Passport Shipping — *Jun 2023 – Present*
-Sole Analytics Engineer owning end-to-end pipelines, core dimensional models, and analytics infrastructure for operations. Built production **dbt/Snowflake** models for at-risk shipments, SLA compliance, and cost-per-pound analytics — including an SLA/at-risk pipeline that tracks shipments across milestone segments and carrier + country lanes. Shipped production **agentic AI** (the Analytics Agent System below).
+**Senior Analytics Engineer** · Passport Shipping, *Jun 2023 – Present*
+Sole Analytics Engineer owning end-to-end pipelines, core dimensional models, and analytics infrastructure for operations. Built production **dbt/Snowflake** models for at-risk shipments, SLA compliance, and cost-per-pound analytics, including an SLA/at-risk pipeline that tracks shipments across milestone segments and carrier + country lanes. Shipped production **agentic AI** (the Analytics Agent System below).
 
-**Credit Intelligence Data Analyst (SSr)** · Banco Itaú — *Oct 2022 – Jun 2023*
+**Credit Intelligence Data Analyst (SSr)** · Banco Itaú, *Oct 2022 – Jun 2023*
 Owned credit-risk reporting infrastructure and relational datasets; designed production **SQL Server** stored procedures and built executive dashboards in Python Dash and Excel.
 
-**BI Data Analyst** · Accenture — *Feb 2021 – Sep 2022*
+**BI Data Analyst** · Accenture, *Feb 2021 – Sep 2022*
 Built **Power BI** / Excel reporting, Power Query data preparation, and Power Apps workflow automation.
 
 ## Tech stack
@@ -53,10 +53,10 @@ Built **Power BI** / Excel reporting, Power Query data preparation, and Power Ap
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**analytics-engineering-ai-workspace**](https://github.com/hilariogodoy/analytics-engineering-ai-workspace) | AI control plane for analytics engineering — collects requests from Slack, Jira and Gmail, plans solutions via MCP servers (Snowflake, dbt, Tableau) and ships the output as a PR / dashboard / n8n automation, with human-in-the-loop gates. | Python · Agents · MCP |
-| [**l2d-shipments**](https://github.com/hilariogodoy/l2d-shipments) | Model to detect shipments in transit that are likely to be delayed — SLA / at-risk detection on logistics data. | Python · dbt · Snowflake |
-| [**sound-factory**](https://github.com/hilariogodoy/sound-factory) | Autonomous AI music-production engine that treats DSP audio synthesis like a data warehouse pipeline — Medallion architecture (Bronze/Silver/Gold) with LangGraph orchestration. | Python · LangGraph · Agents |
-| [**temp_humidity_data_pipeline**](https://github.com/hilariogodoy/temp_humidity_data_pipeline) | End-to-end pipeline for temperature/humidity sensor data — ingestion to analytics-ready models. | Python |
+| [**analytics-engineering-ai-workspace**](https://github.com/hilariogodoy/analytics-engineering-ai-workspace) | AI control plane for analytics engineering: collects requests from Slack, Jira and Gmail, plans solutions via MCP servers (Snowflake, dbt, Tableau) and ships the output as a PR / dashboard / n8n automation, with human-in-the-loop gates. | Python · Agents · MCP |
+| [**l2d-shipments**](https://github.com/hilariogodoy/l2d-shipments) | Model to detect shipments in transit that are likely to be delayed: SLA / at-risk detection on logistics data. | Python · dbt · Snowflake |
+| [**sound-factory**](https://github.com/hilariogodoy/sound-factory) | Autonomous AI music-production engine that treats DSP audio synthesis like a data warehouse pipeline: Medallion architecture (Bronze/Silver/Gold) with LangGraph orchestration. | Python · LangGraph · Agents |
+| [**temp_humidity_data_pipeline**](https://github.com/hilariogodoy/temp_humidity_data_pipeline) | End-to-end pipeline for temperature/humidity sensor data: ingestion to analytics-ready models. | Python |
 | [**demand-forecasting**](https://github.com/hilariogodoy/demand-forecasting) | Weekly demand forecasting with regression modeling. | Python · Jupyter |
 
 ---
